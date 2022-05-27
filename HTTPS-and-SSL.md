@@ -28,3 +28,8 @@ define('FORCE_SSL_ADMIN', true);
 
 3. Replace URL in wordpress 
 Example in Elementory replace 
+
+
+# On server
+
+https://seohost.pl/pomoc/jak-zainstalowac-certyfikat-ssl-w-directadmin
