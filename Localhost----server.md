@@ -44,3 +44,6 @@ In 'public_html'
 *     Run as dry run – dopóki ta opcja jest zaznaczona, żadne zmiany NIE zostaną wprowadzone, więc należy ją odznaczyć
 
 
+## MORE
+
+https://bravenew.pl/2018/06/wordpress-mam-domene-i-serwer-jak-zainstalowac-wordpressa/
